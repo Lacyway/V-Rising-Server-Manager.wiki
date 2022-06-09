@@ -2,7 +2,7 @@ The server manager includes 2 settings editors. One for ServerGameSettings.json 
 
 **Do not change these files!** Create your own from scratch using the editors and put them in your worlds save folder. That way they won't be overwritten by an update. If you have any from before you can load them in the editor by clicking `File > Load`.
 
-The Game Settings Editor includes presets from the game that you can load by clicking Presets at the top.
+The Game Settings Editor includes presets from the game that you can load by clicking Presets at the top. If you want to load another preset after loading one you have to restart the editor.
 
 
 ***
