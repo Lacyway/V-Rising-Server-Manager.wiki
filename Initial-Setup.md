@@ -25,3 +25,5 @@ Set up the `Server Folder`, `Save Folder` and `Log Folder`. The standard values 
 
 
 Click `Save` when you are done and then click `Update Game Server` and let it run once. Once SteamCMD is done you can set up a `Server Name` and `Save Name` under `Server Launch Settings`. If you have an existing save and have pointed the `Save Folder` to the correct location you can use the same save (or 'world') name.
+
+When you are ready, proceed to [Settings Editor](https://github.com/Lacyway/V-Rising-Server-Manager/wiki/Settings-Editor).
