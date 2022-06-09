@@ -1,2 +1,1 @@
-This wiki is designed to help with the usage of the Server Manager.
-
+This wiki is designed to help with the usage of the Server Manager. Navigate using the sidebar on the right.
