@@ -10,7 +10,7 @@ The Game Settings Editor includes presets from the game that you can load by cli
 
 You can also set up auto load on files so that they are automatically loaded when you open the editors. These settings can be found in the `Manager Settings` under `Editors`. Below is an example of a properly set up auto load. This is for a save named 'world1' using the standard `Save Folder` `C:\Users\YOURUSERNAME\AppData\LocalLow\Stunlock Studios\VRisingServer`.
 
-![EditorSettingsExample](https://i.imgur.com/uFNXAKr.png)
+![EditorSettingsExample](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/wiki/wiki2.png)
 
 
 ***
