@@ -5,7 +5,7 @@ In the below example I will extract the files to `C:\GameServers\VSM`, it should
 ![Folder](https://i.imgur.com/8As6c9N.png)
 
 Start the application with `VRisingServerManager.exe`. You will be in the main menu of the application. Start by clicking `Manager Settings` on the right.
-![MainApp](https://i.imgur.com/DX7ZjJT.png)
+![MainApp](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/mainwindow.png)
 
 
 ***
@@ -18,7 +18,7 @@ Set up the `Server Folder`, `Save Folder` and `Log Folder`. The standard values 
 * Verify Updates runs a validation of the game files after every update. This also overwrites the adminlist.txt and banlist.txt, but the application makes sure to create a backup before and then putting them back in.
 * Auto-Update scans for updates at a set interval by running SteamCMD and parsing the information it can get from the steam database as accurately as it can. Send Message sends a message through RCON to all users warning them that an update is about to happen and then waits 5 minutes before running the update. This requires RCON enabled and configured under the RCON Console in the main menu.
 
-![AppSettings](https://i.imgur.com/lH2v6cu.png)
+![AppSettings](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/wiki/wiki1.png)
 
 
 ***
