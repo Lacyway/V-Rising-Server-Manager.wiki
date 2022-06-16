@@ -8,4 +8,4 @@ Click 'Copy Webhook URL' and go back to the server manager. Click `Manager Setti
 
 You can customize each message for a certain event. If you want to disable it, leave the entire field blank. In the example below, the event that fires when the server waits 5 minutes to restart for an update is never sent to the channel.
 
-![WebhookMessageExample](https://i.imgur.com/eW2EsvY.png)
+![WebhookMessageExample](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/wiki/wiki5.png)
