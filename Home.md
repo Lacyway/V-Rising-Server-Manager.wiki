@@ -1,1 +1,2 @@
 This wiki is designed to help with the usage of the Server Manager. Navigate using the sidebar on the right.
+If this is your first time using VSM, it's recommended to go to [Initial Setup](https://github.com/Lacyway/V-Rising-Server-Manager/wiki/Initial-Setup).
