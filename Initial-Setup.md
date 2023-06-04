@@ -16,10 +16,10 @@ Start the application with `VRisingServerManager.exe`. You will be in the main v
 Set up the settings to your preferences. Each setting affects every server added to VSM.
 
 ### Main Settings
-* Verify Updates runs a validation of the game files after every update.
-* Auto-Update checks for updates at a set interval by running SteamCMD and parsing the information it can get from the steam database as accurately as it can.
-* Interval is how often the Auto-Update should look for an update in minutes.
-* Show SteamCMD Window determines whether the SteamCMD window should be visible during updates or not. Useful when troubleshooting.
+* `Verify Updates` runs a validation of the game files after every update.
+* `Auto-Update` checks for updates at a set interval by running SteamCMD and parsing the information it can get from the steam database as accurately as it can.
+* `Interval` is how often the Auto-Update should look for an update in minutes.
+* `Show SteamCMD Window` determines whether the SteamCMD window should be visible during updates or not. Useful when troubleshooting.
 
 ![AppSettings](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/wiki/wiki1.png)
 
