@@ -4,14 +4,14 @@ Once the download is finished extract the contents of the .zip file to any direc
 In the below example I will extract the files to `C:\VSM`, it should then look like as follows:
 ![Folder](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/wiki/wiki6.png)
 
-Start the application with `VRisingServerManager.exe`. You will be in the main view of the application. Start by clicking `VSM Settings` on the right.
+Start the application with `VRisingServerManager.exe`. You will be in the main view of the application. Start by clicking `VSM Settings` under `Editors and Settings`.
 ![MainApp](https://raw.githubusercontent.com/Lacyway/V-Rising-Server-Manager/master/Resources/mainwindow.png)
 
 
 ***
 
 
-Set up the settings to your preferences.
+Set up the settings to your preferences. Each setting affects every server added to VSM.
 
 ### Main Settings
 * Verify Updates runs a validation of the game files after every update.
